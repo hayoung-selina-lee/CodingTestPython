@@ -1,0 +1,15 @@
+#1. Arrays & Strings
+
+#2. Hash Map / Set
+
+#3. Two Pointers / Sliding Window
+
+#4. Binary Search
+
+#5. Linked List
+
+#6. Stack / Queue
+
+#7. Trees / Graphs (DFS/BFS)
+
+#8. Dynamic Programming (only 3–4 main patterns)
